@@ -1,0 +1,85 @@
+.bg-containeryoga{
+    background-image: url("https://assets.ccbp.in/frontend/static-website/yoga-bg.png");
+    background-size:cover;
+    width: 800px;
+    height: 1200px;
+}
+.heading-home{
+    color: #132d84;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    padding: 15px;
+
+}
+.img-homeyoga{
+    width: 350px;
+    height: 350px;
+    margin-top: 450px;
+}
+.para-homeyoga{
+    color: black;
+    font-family: lucida;
+    font-size: 15px;
+    padding: 15px;
+}
+.button-homeyoga{
+    background-color: #132d84;
+    color: white;
+    border-radius:8px ;
+}
+.card-typeyoga{
+    text-align: center;
+}
+.bg-containeryogatype{
+    background-color: #ffedcb;
+     width: 800px;
+    height: 1200px;
+    
+}
+.img-typeyoga{
+     width: 350px;
+    height: 350px;
+    margin: 10px;
+
+}
+.heading-typesyoga{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    padding: 10px;
+    font-weight: bold;
+    color: #132d84;
+}
+.card-typeyoga{
+    background-color: hsl(39, 91%, 78%);
+  border-radius: 15px;
+  margin: 15px;
+
+}
+.img-card2{
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    margin-right: 50px;
+}
+.heading-cardtypeyoga{
+    color: #132d84;
+    padding: 10px;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    padding-right: 390px;
+}
+.para-cardtypeyoga{
+    padding-left:10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+}
+.button-typeyoga{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 350px;
+}
